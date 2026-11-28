@@ -87,7 +87,8 @@
     "category": "official",
     "badge": "البث الرسمي المباشر",
     "country": "الجزائر",
-    "streamUrl": "https://webradio1.tda.dz:8001/Coran_64K.mp3",
+    "streamUrl": "https://webradio1.tda.dz/Coran_64K.mp3",
+    "backupUrl": "https://webradio2.tda.dz/Coran_64K.mp3",
     "description": "البث الحي الرسمي لإذاعة القرآن الكريم الجزائرية - تلاوات ودروس ومحاضرات علمية",
     "isVerified": true,
     "order": 8
