@@ -2478,7 +2478,10 @@
       "letter": "ي",
       "recitations": [
         "mp3quran_152_152",
-        "archive_yasser_salama_hadr"
+        "archive_yasser_salama_hadr",
+        "archive_yasser_salama_hadr_fast",
+        "archive_yasser_salama_murattal_old",
+        "archive_yasser_salama_qaloon_amma"
       ]
     },
     {
@@ -2555,6 +2558,46 @@
       "filePattern": "{surah3}.mp3",
       "urlTemplate": "https://archive.org/download/Yaser_Salamah/{surah3}.mp3",
       "surahCount": 114,
+      "enabled": true
+    },
+    {
+      "id": "archive_yasser_salama_hadr_fast",
+      "reciterId": "mp3quran_reciter_152",
+      "sourceId": "archive",
+      "reciterName": "ياسر سلامة",
+      "moshafName": "حفص عن عاصم - حدر سريع",
+      "riwaya": "حفص عن عاصم",
+      "server": "https://archive.org/download/alfirdwsiy2M01807/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/alfirdwsiy2M01807/{surah3}.mp3",
+      "surahCount": 114,
+      "enabled": true
+    },
+    {
+      "id": "archive_yasser_salama_murattal_old",
+      "reciterId": "mp3quran_reciter_152",
+      "sourceId": "archive",
+      "reciterName": "ياسر سلامة",
+      "moshafName": "حفص عن عاصم - ترتيل (تسجيل سابق)",
+      "riwaya": "حفص عن عاصم",
+      "server": "https://archive.org/download/Yasser_Salama-MoroccoVoice/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Yasser_Salama-MoroccoVoice/{surah3}.mp3",
+      "surahCount": 114,
+      "enabled": true
+    },
+    {
+      "id": "archive_yasser_salama_qaloon_amma",
+      "reciterId": "mp3quran_reciter_152",
+      "sourceId": "archive",
+      "reciterName": "ياسر سلامة",
+      "moshafName": "قالون عن نافع - جزء عم",
+      "riwaya": "قالون عن نافع",
+      "server": "https://archive.org/download/078_20210418vvvvvvvvvvvvvvvvvvvv/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/078_20210418vvvvvvvvvvvvvvvvvvvv/{surah3}.mp3",
+      "surahCount": 37,
+      "surahList": [78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
       "enabled": true
     },
     {

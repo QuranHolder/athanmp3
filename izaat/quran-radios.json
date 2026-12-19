@@ -2927,5 +2927,56 @@
     "isVerified": true,
     "order": 218,
     "surahCount": 114
+  },
+  {
+    "id": "yasser_salamah_hadr_fast",
+    "name": "الشيخ ياسر سلامة - الحدر السريع",
+    "category": "reciters",
+    "badge": "حفص عن عاصم - حدر",
+    "country": "مصر",
+    "streamUrl": "https://archive.org/download/alfirdwsiy2M01807/{surah3}.mp3",
+    "backupUrl": "https://archive.org/download/Yaser_Salamah/{surah3}.mp3",
+    "description": "المصحف الكامل بطريقة الحدر السريع (114 سورة) للمراجعة المكثفة بصوت الشيخ ياسر سلامة",
+    "isVerified": true,
+    "order": 219,
+    "surahCount": 114
+  },
+  {
+    "id": "yasser_salamah_murattal_old",
+    "name": "الشيخ ياسر سلامة - الترتيل (تسجيل سابق)",
+    "category": "reciters",
+    "badge": "حفص عن عاصم - مرتل",
+    "country": "مصر",
+    "streamUrl": "https://archive.org/download/Yasser_Salama-MoroccoVoice/{surah3}.mp3",
+    "backupUrl": "https://archive.org/download/zzzz002_20220624z/{surah3}.mp3",
+    "description": "المصحف المرتل الكامل (114 سورة) برواية حفص عن عاصم — تسجيل متأنٍ سابق بجودة عالية بصوت الشيخ ياسر سلامة",
+    "isVerified": true,
+    "order": 220,
+    "surahCount": 114
+  },
+  {
+    "id": "yasser_salamah_qaloon_amma",
+    "name": "الشيخ ياسر سلامة - قالون (جزء عم)",
+    "category": "reciters",
+    "badge": "رواية قالون عن نافع",
+    "country": "مصر",
+    "streamUrl": "https://archive.org/download/078_20210418vvvvvvvvvvvvvvvvvvvv/{surah3}.mp3",
+    "backupUrl": "https://archive.org/download/rabieaaa2017_yahoo_078780000070/{surah3}.mp3",
+    "description": "تلاوة جزء عم (37 سورة) برواية قالون عن نافع بصوت الشيخ ياسر سلامة",
+    "isVerified": true,
+    "order": 221,
+    "surahCount": 37,
+    "surahList": [78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114]
+  },
+  {
+    "id": "yasser_salamah_ruqyah",
+    "name": "الشيخ ياسر سلامة - الرقية الشرعية",
+    "category": "reciters",
+    "badge": "أذكار وتحصين",
+    "country": "مصر",
+    "streamUrl": "https://archive.org/download/347-y-salamah-roqyah/347_Y_Salamah_Roqyah.mp3",
+    "description": "الرقية الشرعية الكاملة بصوت الشيخ ياسر سلامة",
+    "isVerified": true,
+    "order": 222
   }
 ]
