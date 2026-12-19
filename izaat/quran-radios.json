@@ -5,8 +5,8 @@
     "category": "official",
     "badge": "البث الرسمي المباشر",
     "country": "مصر",
-    "streamUrl": "https://stream.zeno.fm/4x4f43v52hhvv",
-    "backupUrl": "https://stream.radiojar.com/8s5u5tpdtwzuv",
+    "streamUrl": "https://stream.radiojar.com/8s5u5tpdtwzuv",
+    "backupUrl": "https://radio.xecod.com/station/quran-cairo",
     "description": "البث الحي المباشر لإذاعة القرآن الكريم من القاهرة - تلاوات وبرامج دينية على مدار الساعة",
     "isVerified": true,
     "order": 1
@@ -59,24 +59,23 @@
   },
   {
     "id": "kuwait_official",
-    "name": "إذاعة القرآن الكريم من الكويت",
+    "name": "إذاعة القرآن الكريم من الكويت (98.9 FM)",
     "category": "official",
     "badge": "البث الرسمي المباشر",
     "country": "الكويت",
     "streamUrl": "https://kwtkrdota.cdn.mangomolo.com/qrrdo/qrrdo.stream_aac/chunklist.m3u8",
-    "description": "تلاوات قرآنية مباركة وبرامج دينية متواصلة من دولة الكويت",
+    "description": "البث الرسمي المباشر لإذاعة القرآن الكريم من دولة الكويت (98.9 FM) - تلاوات قرآنية مباركة وبرامج دينية متواصلة",
     "isVerified": true,
     "order": 6,
     "backupUrl": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3"
   },
   {
     "id": "kuwait_dhikr",
-    "name": "إذاعة الذكر الحكيم من الكويت",
+    "name": "إذاعة الذكر الحكيم من الكويت (94.9 FM)",
     "category": "official",
     "badge": "بث مباشر 24/7",
     "country": "الكويت",
-    "streamUrl": "https://kwtkrdota.cdn.mangomolo.com/qrrdo/qrrdo.stream_aac/chunklist.m3u8",
-    "backupUrl": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3",
+    "streamUrl": "https://kwtkrdota.cdn.mangomolo.com/daraerdo/daraerdo.stream_aac/chunklist.m3u8",
     "description": "إذاعة الذكر الحكيم لتلاوة القرآن الكريم من دولة الكويت (94.9 FM) - تلاوات خاشعة على مدار الساعة لأشهر القراء",
     "isVerified": true,
     "order": 7
@@ -2901,6 +2900,32 @@
     "isVerified": true,
     "order": 216,
     "backupUrl": "https://server15.mp3quran.net/a-rushdi/Almusshaf-Al-Mo-lim/{surah3}.mp3",
+    "surahCount": 114
+  },
+  {
+    "id": "yasser_salamah_hadr",
+    "name": "الشيخ ياسر سلامة - مصحف الحدر",
+    "category": "reciters",
+    "badge": "حفص عن عاصم - حدر",
+    "country": "مصر",
+    "streamUrl": "https://archive.org/download/Yaser_Salamah/{surah3}.mp3",
+    "backupUrl": "https://media.way2quran.com/yasser-salama/hafs-an-asim/{surah3}.mp3",
+    "description": "المصحف الكامل بالحدر (114 سورة) برواية حفص عن عاصم بصوت الشيخ ياسر سلامة",
+    "isVerified": true,
+    "order": 217,
+    "surahCount": 114
+  },
+  {
+    "id": "amr_al_basati_hadr",
+    "name": "الشيخ عمرو البساطي - مصحف الحدر",
+    "category": "reciters",
+    "badge": "حفص عن عاصم - حدر",
+    "country": "مصر",
+    "streamUrl": "https://archive.org/download/amr-albassati-7edr/{surah3}.mp3",
+    "backupUrl": "https://media.way2quran.com/amr-al-basati/hafs-an-asim/{surah3}.mp3",
+    "description": "المصحف الكامل بالحدر (114 سورة) برواية حفص عن عاصم بصوت الشيخ عمرو البساطي",
+    "isVerified": true,
+    "order": 218,
     "surahCount": 114
   }
 ]
