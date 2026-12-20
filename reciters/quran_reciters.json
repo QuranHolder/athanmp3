@@ -156,6 +156,26 @@
     {
       "id": 25,
       "name": "ترجمة معاني القرآن الكريم"
+    },
+    {
+      "id": 26,
+      "name": "خلاد عن حمزة"
+    },
+    {
+      "id": 27,
+      "name": "ابن وردان عن أبي جعفر"
+    },
+    {
+      "id": 28,
+      "name": "روح عن يعقوب الحضرمي"
+    },
+    {
+      "id": 29,
+      "name": "إسحاق الوراق عن خلف العاشر"
+    },
+    {
+      "id": 30,
+      "name": "إدريس الحداد عن خلف العاشر"
     }
   ],
   "reciters": [
@@ -290,8 +310,27 @@
       "name": "أحمد عيسى المعصراوي",
       "letter": "أ",
       "recitations": [
-        "mp3quran_278_290",
-        "mp3quran_278_289"
+        "mp3quran_278_289",
+        "archive_masarawi_qalun",
+        "archive_masarawi_warsh",
+        "archive_masarawi_shuba",
+        "archive_masarawi_bazzi",
+        "archive_masarawi_qunbul",
+        "archive_masarawi_duri_abuamr",
+        "archive_masarawi_susi",
+        "archive_masarawi_hisham",
+        "archive_masarawi_ibn_dhakwan",
+        "archive_masarawi_khalaf",
+        "archive_masarawi_khallad",
+        "archive_masarawi_abu_harith",
+        "archive_masarawi_duri_kisai",
+        "archive_masarawi_ibn_wardan",
+        "archive_masarawi_ibn_jammaz",
+        "archive_masarawi_ruways",
+        "archive_masarawi_rawh",
+        "archive_masarawi_ishaq",
+        "archive_masarawi_idris",
+        "mp3quran_278_290"
       ]
     },
     {
@@ -681,6 +720,14 @@
       "letter": "ح",
       "recitations": [
         "mp3quran_286_299"
+      ]
+    },
+    {
+      "id": "archive_reciter_hassan_masarawi",
+      "name": "حسن عيسى المعصراوي",
+      "letter": "ح",
+      "recitations": [
+        "archive_hassan_masarawi_warsh_asbahani"
       ]
     },
     {
@@ -5214,16 +5261,295 @@
       "enabled": true
     },
     {
+      "id": "archive_masarawi_qalun",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "قالون عن نافع - مرتل",
+      "riwaya": "قالون عن نافع",
+      "server": "https://archive.org/download/AhmadIssaAlMaasaraawi_Qaloun/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/AhmadIssaAlMaasaraawi_Qaloun/{surah3}.mp3",
+      "surahCount": 114,
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_warsh",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "ورش عن نافع - من الذاريات إلى الناس",
+      "riwaya": "ورش عن نافع",
+      "server": "https://archive.org/download/Al_Masarawy-20_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-20_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_shuba",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "شعبة عن عاصم - من الذاريات إلى الناس",
+      "riwaya": "شعبة عن عاصم",
+      "server": "https://archive.org/download/Al_Masarawy-16_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-16_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_bazzi",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "البزي عن ابن كثير - من الذاريات إلى الناس",
+      "riwaya": "البزي عن ابن كثير",
+      "server": "https://archive.org/download/Al_Masarawy-6_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-6_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_qunbul",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "قنبل عن ابن كثير - من الذاريات إلى الناس",
+      "riwaya": "قنبل عن ابن كثير",
+      "server": "https://archive.org/download/Al_Masarawy-18_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-18_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_duri_abuamr",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "الدوري عن أبي عمرو - من الذاريات إلى الناس",
+      "riwaya": "الدوري عن أبي عمرو",
+      "server": "https://archive.org/download/Al_Masarawy-7_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-7_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_susi",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "السوسي عن أبي عمرو - من الذاريات إلى الناس",
+      "riwaya": "السوسي عن أبي عمرو",
+      "server": "https://archive.org/download/Al_Masarawy-9_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-9_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_hisham",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "هشام عن ابن عامر - من الذاريات إلى الناس",
+      "riwaya": "هشام عن ابن عامر",
+      "server": "https://archive.org/download/Al_Masarawy-19_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-19_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_ibn_dhakwan",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "ابن ذكوان عن ابن عامر - من الذاريات إلى الناس",
+      "riwaya": "ابن ذكوان عن ابن عامر",
+      "server": "https://archive.org/download/Al_Masarawy-13_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-13_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_khalaf",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "خلف عن حمزة - من الذاريات إلى الناس",
+      "riwaya": "خلف عن حمزة",
+      "server": "https://archive.org/download/Al_Masarawy-12_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-12_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_khallad",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "خلاد عن حمزة - من الذاريات إلى الناس",
+      "riwaya": "خلاد عن حمزة",
+      "server": "https://archive.org/download/a7mad--3esa-alma3srawy-----mp3------quran---by--____--reeding-of--khallad---an/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/a7mad--3esa-alma3srawy-----mp3------quran---by--____--reeding-of--khallad---an/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_abu_harith",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "أبو الحارث عن الكسائي - من الذاريات إلى الناس",
+      "riwaya": "أبو الحارث عن الكسائي",
+      "server": "https://archive.org/download/Al_Masarawy-1_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-1_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_duri_kisai",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "الدوري عن الكسائي - من الذاريات إلى الناس",
+      "riwaya": "الدوري عن الكسائي",
+      "server": "https://archive.org/download/Al_Masarawy-8_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-8_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_ibn_wardan",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "ابن وردان عن أبي جعفر - من الذاريات إلى الناس",
+      "riwaya": "ابن وردان عن أبي جعفر",
+      "server": "https://archive.org/download/Al_Masarawy-5_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-5_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_ibn_jammaz",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "ابن جماز عن أبي جعفر - من الذاريات إلى الناس",
+      "riwaya": "ابن جماز عن أبي جعفر",
+      "server": "https://archive.org/download/Al_Masarawy-4_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-4_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_ruways",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "رويس عن يعقوب الحضرمي - من الذاريات إلى الناس",
+      "riwaya": "رويس عن يعقوب الحضرمي",
+      "server": "https://archive.org/download/Al_Masarawy-15_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-15_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_rawh",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "روح عن يعقوب الحضرمي - من الذاريات إلى الناس",
+      "riwaya": "روح عن يعقوب الحضرمي",
+      "server": "https://archive.org/download/Al_Masarawy-14_uP_bY_mUSLEm/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/Al_Masarawy-14_uP_bY_mUSLEm/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_ishaq",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "إسحاق الوراق عن خلف العاشر - من الذاريات إلى الناس",
+      "riwaya": "إسحاق الوراق عن خلف العاشر",
+      "server": "https://archive.org/download/yolyo2014_yahoo_05724577524545457247245745724/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/yolyo2014_yahoo_05724577524545457247245745724/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_masarawi_idris",
+      "reciterId": "mp3quran_reciter_278",
+      "sourceId": "archive",
+      "reciterName": "أحمد عيسى المعصراوي",
+      "moshafName": "إدريس الحداد عن خلف العاشر - من الذاريات إلى الناس",
+      "riwaya": "إدريس الحداد عن خلف العاشر",
+      "server": "https://archive.org/download/a7mad--3esa-alma3srawy-----mp3------quran---by--____--reeding-of-edrees-an-khl/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/a7mad--3esa-alma3srawy-----mp3------quran---by--____--reeding-of-edrees-an-khl/{surah3}.mp3",
+      "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
       "id": "mp3quran_278_290",
       "reciterId": "mp3quran_reciter_278",
       "sourceId": "mp3quran",
       "reciterName": "أحمد عيسى المعصراوي",
-      "moshafName": "قراءة يعقوب الحضرمي بروايتي رويس وروح - مرتل",
+      "moshafName": "قراءة يعقوب الحضرمي بروايتي رويس وروح - من الذاريات إلى الناس",
       "riwaya": "قراءة يعقوب الحضرمي بروايتي رويس وروح",
       "server": "https://cdn.mp3quran.net/audio/ahmad-masarawi/r2/",
       "filePattern": "{surah3}.mp3",
       "urlTemplate": "https://cdn.mp3quran.net/audio/ahmad-masarawi/r2/{surah3}.mp3",
       "surahCount": 64,
+      "surahList": [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114],
+      "enabled": true
+    },
+    {
+      "id": "archive_hassan_masarawi_warsh_asbahani",
+      "reciterId": "archive_reciter_hassan_masarawi",
+      "sourceId": "archive",
+      "reciterName": "حسن عيسى المعصراوي",
+      "moshafName": "ورش عن نافع من طريق أبي بكر الأصبهاني - مرتل",
+      "riwaya": "ورش عن نافع من طريق أبي بكر الأصبهاني",
+      "server": "https://archive.org/download/002_20200rgvvffdbdgfggfg425/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/002_20200rgvvffdbdgfggfg425/{surah3}.mp3",
+      "surahCount": 114,
       "enabled": true
     },
     {
