@@ -1,6 +1,6 @@
 # Adhan MP3 Collection — أذان | Islamic Call to Prayer Audio Files
 
-A curated collection of **224 high-quality Adhan (Azan / Athan / أذان) MP3 recordings** from renowned muezzins and iconic mosques around the world.
+A curated collection of **254 high-quality Adhan (Azan / Athan / أذان) MP3 recordings** from renowned muezzins and iconic mosques around the world.
 
 ---
 
@@ -8,7 +8,7 @@ A curated collection of **224 high-quality Adhan (Azan / Athan / أذان) MP3 r
 
 | Stat | Value |
 | --- | --- |
-| Total recordings | **224** |
+| Total recordings | **254** |
 | Named muezzins | **150+** |
 | Countries & regions | **25+** |
 | Special Fajr recordings | **15+** |
@@ -25,6 +25,23 @@ A curated collection of **224 high-quality Adhan (Azan / Athan / أذان) MP3 r
 | Mohamed Siddiq El-Minshawi | محمد صديق المنشاوي | Egypt |
 | Mahmoud Khalil Al Hussary | محمود خليل الحصري | Egypt (Cairo) |
 | Muhammad Refaat | محمد رفعت | Egypt (Cairo) |
+| Kamel Youssef Al Bahtimi | كامل يوسف البهتيمي | Egypt |
+| Muhammad Imran | محمد عمران | Egypt |
+| Ali Mahmoud | علي محمود | Egypt |
+| Taha Al Fashni | طه الفشني | Egypt |
+| Raghib Mustafa Ghalwash | راغب مصطفى غلوش | Egypt |
+| Abdulazim Zaher | عبد العظيم زاهر | Egypt |
+| Abdulfattah Al Shaashaei | عبد الفتاح الشعشاعي | Egypt |
+| Ahmed Al Ruzaiqi | أحمد الرزيقي | Egypt |
+| Muhammad Salama | محمد سلامة | Egypt |
+| Mahmoud Abdulhakam | محمود عبد الحكم | Egypt |
+| Mansour Al Shami Al Damanhouri | منصور الشامي الدمنهوري | Egypt |
+| Al Shahat Muhammad Anwar | الشحات محمد أنور | Egypt |
+| Abdelghany Abdullah Sarhan | عبد الغني عبدالله سرحان | Egypt (Fajr) |
+| Islam Sobhi | إسلام صبحي | Egypt |
+| Ahmed Al Ajmi | أحمد العجمي | Saudi Arabia |
+| Ibrahim Al Baloushi | إبراهيم البلوشي | UAE |
+| Hassan Zubaidi | حسان زبيدي | Al-Haram Al-Maki (Mecca) |
 | Mahmoud Ali Al Banna | محمود علي البنا | Egypt (Cairo) |
 | Mustafa Ismail | مصطفى إسماعيل | Egypt |
 | Nasser Al Qatami | ناصر القطامي | Saudi Arabia |
