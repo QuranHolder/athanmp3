@@ -839,7 +839,8 @@
       "name": "خليفة الطنيجي",
       "letter": "خ",
       "recitations": [
-        "mp3quran_24_24"
+        "mp3quran_24_24",
+        "archive_khalifa_altunaiji_hadr"
       ]
     },
     {
@@ -2657,6 +2658,19 @@
       "server": "https://archive.org/download/amr-albassati-7edr/",
       "filePattern": "{surah3}.mp3",
       "urlTemplate": "https://archive.org/download/amr-albassati-7edr/{surah3}.mp3",
+      "surahCount": 114,
+      "enabled": true
+    },
+    {
+      "id": "archive_khalifa_altunaiji_hadr",
+      "reciterId": "mp3quran_reciter_24",
+      "sourceId": "archive",
+      "reciterName": "خليفة الطنيجي",
+      "moshafName": "حفص عن عاصم - حدر",
+      "riwaya": "حفص عن عاصم",
+      "server": "https://archive.org/download/khalifa-altnygy-hadr-noskha-mosarra3a-full-114/",
+      "filePattern": "{surah3}.mp3",
+      "urlTemplate": "https://archive.org/download/khalifa-altnygy-hadr-noskha-mosarra3a-full-114/{surah3}.mp3",
       "surahCount": 114,
       "enabled": true
     },

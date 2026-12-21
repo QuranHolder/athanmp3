@@ -3269,5 +3269,18 @@
     "isVerified": true,
     "order": 243,
     "surahCount": 114
+  },
+  {
+    "id": "khalifa_altunaiji_hadr",
+    "name": "الشيخ خليفة الطنيجي - مصحف الحدر",
+    "category": "reciters",
+    "badge": "حفص عن عاصم - حدر",
+    "country": "الإمارات",
+    "streamUrl": "https://archive.org/download/khalifa-altnygy-hadr-noskha-mosarra3a-full-114/{surah3}.mp3",
+    "backupUrl": "https://archive.org/download/eeeeeeeeeeeeeeeeeeeeeeeee0_201908/{surah3}.mp3",
+    "description": "المصحف الكامل بالحدر (114 سورة) برواية حفص عن عاصم بصوت الشيخ خليفة الطنيجي",
+    "isVerified": true,
+    "order": 244,
+    "surahCount": 114
   }
 ]
